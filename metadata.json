@@ -1,0 +1,6 @@
+{
+  "name": "M.V.O.G.O. Core - Living Review & Meta-Analysis",
+  "description": "Plateforme bilingue d'intelligence épidémiologique, revues systématiques vivantes PRISMA et méta-analyses automatisées (DerSimonian-Laird) propulsée par l'IA Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
